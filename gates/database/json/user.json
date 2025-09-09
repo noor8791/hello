@@ -1,0 +1,23 @@
+[
+    {
+        "name" : "noor",
+        "email" : "noor@gmail.com",
+        "role" : "admin",
+        "age" : 20,
+        "password" : 123
+    },
+    {
+        "name" : "aaa",
+        "email" : "aaa@gmail.com",
+        "role" : "read",
+        "age" : 25,
+        "password" : 123
+    },
+    {
+        "name" : "bbb",
+        "email" : "bbb@gmail.com",
+        "role" : "read",
+        "age" : 20,
+        "password" : 123
+    }
+]
